@@ -342,15 +342,17 @@
           </span>
           <h2>Production Products &amp; Developer Tools</h2>
           <p class="section-desc">
-            Outside my corporate architecture role, I build offline-first developer utilities, Atlassian cloud apps, and automation platforms under Vectored.dev with zero data collection and zero subscriptions.
+            Outside my corporate architecture role, I build offline-first developer utilities, Atlassian and monday.com apps, and self-hosted platforms under Vectored.dev, all designed privacy-first.
           </p>
         </div>
 
         <!-- Filter Controls -->
         <div class="filter-tabs reveal">
-          <button type="button" class="tab-btn active" data-filter="all">All Products (7)</button>
+          <button type="button" class="tab-btn active" data-filter="all">All Products (8)</button>
           <button type="button" class="tab-btn" data-filter="devtools">Developer Tools</button>
           <button type="button" class="tab-btn" data-filter="atlassian">Atlassian Cloud Apps</button>
+          <button type="button" class="tab-btn" data-filter="monday">monday.com Apps</button>
+          <button type="button" class="tab-btn" data-filter="selfhosted">Self-Hosted Platforms</button>
           <button type="button" class="tab-btn" data-filter="extension">Browser Extensions</button>
         </div>
 
@@ -505,13 +507,49 @@
             </div>
           </div>
 
-          <!-- 5. Lens by Vectored -->
-          <div class="product-card reveal" data-category="extension devtools">
+          <!-- Recognition Hub for monday.com -->
+          <div class="product-card reveal" data-category="monday">
             <div class="product-header">
               <div class="product-brand">
-                <img loading="lazy" decoding="async" src="assets/projects/lens_icon.webp" alt="Lens logo" class="product-icon">
+                <img loading="lazy" decoding="async" src="assets/projects/rewardhub_monday_icon.webp" alt="Recognition Hub for monday.com logo" class="product-icon">
                 <div class="product-title-wrap">
-                  <h3>Lens</h3>
+                  <h3>Recognition Hub</h3>
+                  <span class="product-platform">monday.com App</span>
+                </div>
+              </div>
+              <span class="badge-live">Live</span>
+            </div>
+            <p class="product-desc">
+              A ground-up rebuild of Recognition Hub for monday.com: a live kudos mural with card templates, company values, GIFs, reactions and comments, AI-assisted drafting, email notifications and moderation, with recognition straight from a board item.
+            </p>
+            <div class="product-tags">
+              <span class="tag-pill">Kudos Mural</span>
+              <span class="tag-pill">Board Item Recognition</span>
+              <span class="tag-pill">AI Draft Assist</span>
+              <span class="tag-pill">Company Values</span>
+              <span class="tag-pill">Moderation</span>
+            </div>
+            <div class="product-actions">
+              <div class="action-links">
+                <a href="https://docs.vectored.dev/rewardhub-monday/" target="_blank" rel="noopener" class="action-link">Docs &rarr;</a>
+              </div>
+              <button type="button" class="preview-btn" data-modal-target="rewardhubmonday">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <span>Preview Specs</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Framelog (formerly Lens) -->
+          <div class="product-card reveal delay-1" data-category="extension devtools">
+            <div class="product-header">
+              <div class="product-brand">
+                <img loading="lazy" decoding="async" src="assets/projects/lens_icon.webp" alt="Framelog logo" class="product-icon">
+                <div class="product-title-wrap">
+                  <h3>Framelog</h3>
                   <span class="product-platform">Chrome &amp; Edge Extension</span>
                 </div>
               </div>
@@ -542,7 +580,43 @@
             </div>
           </div>
 
-          <!-- 6. TimeSheets for Jira -->
+          <!-- Depotex -->
+          <div class="product-card reveal" data-category="selfhosted devtools">
+            <div class="product-header">
+              <div class="product-brand">
+                <img loading="lazy" decoding="async" src="assets/projects/depotex_icon.svg" alt="Depotex logo" class="product-icon">
+                <div class="product-title-wrap">
+                  <h3>Depotex</h3>
+                  <span class="product-platform">Self-Hosted · Docker, Kubernetes &amp; Helm</span>
+                </div>
+              </div>
+              <span class="badge-soon">Coming Soon</span>
+            </div>
+            <p class="product-desc">
+              Self-hosted artifact repository for 18 package formats, including npm, Maven, PyPI, Docker, NuGet, Go and Cargo. Caches the public registries builds depend on and gives security teams SBOMs, vulnerability checks, quarantine and policies around every version, on one server or a cluster.
+            </p>
+            <div class="product-tags">
+              <span class="tag-pill">18 Package Formats</span>
+              <span class="tag-pill">SBOM &amp; Vulnerability Scans</span>
+              <span class="tag-pill">Quarantine &amp; Policies</span>
+              <span class="tag-pill">Registry Proxy Cache</span>
+              <span class="tag-pill">Kubernetes &amp; Helm</span>
+            </div>
+            <div class="product-actions">
+              <div class="action-links">
+                <a href="https://docs.vectored.dev/depotex/" target="_blank" rel="noopener" class="action-link">Preview Docs &rarr;</a>
+              </div>
+              <button type="button" class="preview-btn" data-modal-target="depotex">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <span>Preview Specs</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- TimeSheets for Jira -->
           <div class="product-card reveal delay-1" data-category="atlassian">
             <div class="product-header">
               <div class="product-brand">
