@@ -117,7 +117,7 @@
       ]
     },
     lens: {
-      title: 'Lens by Vectored',
+      title: 'Framelog by Vectored',
       platform: 'Chrome & Edge Extension',
       icon: 'assets/projects/lens_icon.webp',
       images: [
@@ -141,6 +141,58 @@
       links: [
         { label: 'Chrome Web Store', url: 'https://chromewebstore.google.com/detail/lens-by-vectored-tab-capt/gjonlnbkjjlhkcbbebagiadphdfipdki', primary: true },
         { label: 'Documentation', url: 'https://docs.vectored.dev/lens/', primary: false }
+      ]
+    },
+    rewardhubmonday: {
+      title: 'Recognition Hub for monday.com',
+      platform: 'monday.com App',
+      icon: 'assets/projects/rewardhub_monday_icon.webp',
+      images: [
+        'assets/projects/rewardhub-monday/1.webp',
+        'assets/projects/rewardhub-monday/2.webp',
+        'assets/projects/rewardhub-monday/3.webp'
+      ],
+      badge: 'Live',
+      badgeClass: 'badge-live',
+      tagline: 'Peer recognition that lives where monday.com teams already work.',
+      description:
+        'A ground-up rebuild of Recognition Hub on the monday.com platform. A live mural of kudos cards with templates, company values, GIFs, reactions and comments, plus AI-assisted drafting, email notifications and moderation. Teams can recognize someone straight from a board item, with recipients already filled in.',
+      features: [
+        'Live kudos mural in monday.com with five card templates',
+        'Recognize straight from a board item',
+        'AI assist to draft and rewrite recognitions',
+        'Up to 10 custom company values as tags',
+        'Email notifications with editable templates',
+        'Flagging, review queue and admin moderation controls'
+      ],
+      links: [
+        { label: 'Documentation', url: 'https://docs.vectored.dev/rewardhub-monday/', primary: true }
+      ]
+    },
+    depotex: {
+      title: 'Depotex',
+      platform: 'Self-Hosted · Docker, Kubernetes & Helm',
+      icon: 'assets/projects/depotex_icon.svg',
+      images: [
+        'assets/projects/depotex/1.webp',
+        'assets/projects/depotex/2.webp',
+        'assets/projects/depotex/3.webp'
+      ],
+      badge: 'Coming Soon',
+      badgeClass: 'badge-soon',
+      tagline: 'Self-hosted artifact repository with supply-chain security built in.',
+      description:
+        'A self-hosted artifact repository for 18 package formats. It caches the public registries builds depend on, hosts private packages, and gives security teams SBOMs, vulnerability checks, quarantine and policies around every version. It runs on one server or a cluster, with the same features either way.',
+      features: [
+        '18 package formats, including npm, Maven, PyPI, Docker, NuGet, Go and Cargo',
+        'Proxy caching for public registries alongside hosted repositories',
+        'SBOMs and vulnerability findings for stored versions',
+        'Quarantine, blocklists and policies around every version',
+        'Spaces to scope access across teams',
+        'Single server or clustered deployment on Kubernetes with Helm'
+      ],
+      links: [
+        { label: 'Explore Preview Docs', url: 'https://docs.vectored.dev/depotex/', primary: true }
       ]
     },
     timesheets: {
